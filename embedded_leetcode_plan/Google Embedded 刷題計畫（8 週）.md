@@ -54,7 +54,7 @@ Oct 30, 2026 · @Gajoo
 - [ ] 142 Linked List Cycle II
 - [ ] 143 Reorder List
 - [ ] 138 Copy List with Random Pointer
-- [ ] 2 Add Two Numbers
+- [*] 2 Add Two Numbers
 - [ ] 19 Remove Nth Node From End of List
 
 ### C 暖身（週末，純 C 寫）

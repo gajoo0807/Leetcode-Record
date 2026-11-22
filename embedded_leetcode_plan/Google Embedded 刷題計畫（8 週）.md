@@ -48,8 +48,8 @@ Oct 30, 2026 · @Gajoo
 - [x] 1011 Capacity To Ship Packages Within D Days
 - [x] 981 Time Based Key-Value Store
 - [x] 162 Find Peak Element
-- [ ] 206 Reverse Linked List（迭代 + 遞迴各一次）
-- [ ] 92 Reverse Linked List II
+- [x] 206 Reverse Linked List（迭代 + 遞迴各一次）
+- [x] 92 Reverse Linked List II
 - [ ] 25 Reverse Nodes in k-Group
 - [ ] 142 Linked List Cycle II
 - [ ] 143 Reorder List

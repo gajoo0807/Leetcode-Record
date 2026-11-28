@@ -53,7 +53,7 @@ Oct 30, 2026 · @Gajoo
 - [x] 25 Reverse Nodes in k-Group
 - [x] 142 Linked List Cycle II
 - [x] 143 Reorder List
-- [ ] 138 Copy List with Random Pointer
+- [x] 138 Copy List with Random Pointer
 - [*] 2 Add Two Numbers
 - [ ] 19 Remove Nth Node From End of List
 

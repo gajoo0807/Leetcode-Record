@@ -51,7 +51,7 @@ Oct 30, 2026 · @Gajoo
 - [x] 206 Reverse Linked List（迭代 + 遞迴各一次）
 - [x] 92 Reverse Linked List II
 - [x] 25 Reverse Nodes in k-Group
-- [ ] 142 Linked List Cycle II
+- [x] 142 Linked List Cycle II
 - [ ] 143 Reorder List
 - [ ] 138 Copy List with Random Pointer
 - [*] 2 Add Two Numbers

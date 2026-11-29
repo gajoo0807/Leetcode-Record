@@ -55,7 +55,7 @@ Oct 30, 2026 · @Gajoo
 - [x] 143 Reorder List
 - [x] 138 Copy List with Random Pointer
 - [*] 2 Add Two Numbers
-- [ ] 19 Remove Nth Node From End of List
+- [x] 19 Remove Nth Node From End of List
 
 ### C 暖身（週末，純 C 寫）
 
@@ -69,7 +69,7 @@ Graph 是 Google 最愛考的一塊，這兩週投入最多時間；bit manipula
 
 ### Week 3：Tree / Heap / Bit
 
-- [ ] 102 Binary Tree Level Order Traversal
+- [x] 102 Binary Tree Level Order Traversal
 - [ ] 236 Lowest Common Ancestor of a Binary Tree
 - [ ] 98 Validate Binary Search Tree
 - [ ] 230 Kth Smallest Element in a BST

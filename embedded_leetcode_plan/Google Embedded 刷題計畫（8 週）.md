@@ -70,7 +70,7 @@ Graph 是 Google 最愛考的一塊，這兩週投入最多時間；bit manipula
 ### Week 3：Tree / Heap / Bit
 
 - [x] 102 Binary Tree Level Order Traversal
-- [ ] 236 Lowest Common Ancestor of a Binary Tree
+- [x] 236 Lowest Common Ancestor of a Binary Tree
 - [ ] 98 Validate Binary Search Tree
 - [ ] 230 Kth Smallest Element in a BST
 - [ ] 105 Construct Binary Tree from Preorder and Inorder

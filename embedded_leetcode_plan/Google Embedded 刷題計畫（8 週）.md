@@ -73,7 +73,7 @@ Graph 是 Google 最愛考的一塊，這兩週投入最多時間；bit manipula
 - [x] 236 Lowest Common Ancestor of a Binary Tree
 - [x] 98 Validate Binary Search Tree
 - [x] 230 Kth Smallest Element in a BST
-- [ ] 105 Construct Binary Tree from Preorder and Inorder
+- [x] 105 Construct Binary Tree from Preorder and Inorder
 - [ ] 124 Binary Tree Maximum Path Sum
 - [ ] 297 Serialize and Deserialize Binary Tree
 - [ ] 215 Kth Largest Element in an Array（heap + quickselect 兩種）

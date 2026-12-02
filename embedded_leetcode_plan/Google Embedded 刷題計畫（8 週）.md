@@ -79,7 +79,7 @@ Graph 是 Google 最愛考的一塊，這兩週投入最多時間；bit manipula
 - [ ] 215 Kth Largest Element in an Array（heap + quickselect 兩種）
 - [x] 23 Merge k Sorted Lists
 - [ ] 295 Find Median from Data Stream
-- [ ] 621 Task Scheduler
+- [x] 621 Task Scheduler
 - [ ] 191 Number of 1 Bits
 - [ ] 190 Reverse Bits
 - [ ] 338 Counting Bits

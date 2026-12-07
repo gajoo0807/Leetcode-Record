@@ -81,7 +81,7 @@ Graph 是 Google 最愛考的一塊，這兩週投入最多時間；bit manipula
 - [ ] 295 Find Median from Data Stream
 - [x] 621 Task Scheduler
 - [x] 191 Number of 1 Bits
-- [ ] 190 Reverse Bits
+- [x] 190 Reverse Bits
 - [ ] 338 Counting Bits
 - [ ] 136 / 137 Single Number I / II
 - [ ] 371 Sum of Two Integers（不用 +）

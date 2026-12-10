@@ -35,7 +35,7 @@ Oct 30, 2026 · @Gajoo
 - [x] 239 Sliding Window Maximum
 - [x] 42 Trapping Rain Water
 - [x] 739 Daily Temperatures
-- [ ] 84 Largest Rectangle in Histogram
+- [x] 84 Largest Rectangle in Histogram
 - [x] 155 Min Stack
 - [ ] 150 Evaluate Reverse Polish Notation
 - [ ] 394 Decode String

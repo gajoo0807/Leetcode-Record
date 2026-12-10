@@ -85,7 +85,7 @@ Graph 是 Google 最愛考的一塊，這兩週投入最多時間；bit manipula
 - [x] 338 Counting Bits
 - [x] 136 / 137 Single Number I / II
 - [x] 371 Sum of Two Integers（不用 +）
-- [ ] 201 Bitwise AND of Numbers Range
+- [x] 201 Bitwise AND of Numbers Range
 
 ### Week 4：Graph / Union-Find
 

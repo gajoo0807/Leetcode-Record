@@ -37,7 +37,7 @@ Oct 30, 2026 · @Gajoo
 - [x] 739 Daily Temperatures
 - [x] 84 Largest Rectangle in Histogram
 - [x] 155 Min Stack
-- [ ] 150 Evaluate Reverse Polish Notation
+- [x] 150 Evaluate Reverse Polish Notation
 - [ ] 394 Decode String
 
 ### Week 2：Binary Search / Linked List

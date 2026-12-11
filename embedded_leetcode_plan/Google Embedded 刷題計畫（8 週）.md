@@ -38,7 +38,7 @@ Oct 30, 2026 · @Gajoo
 - [x] 84 Largest Rectangle in Histogram
 - [x] 155 Min Stack
 - [x] 150 Evaluate Reverse Polish Notation
-- [ ] 394 Decode String
+- [x] 394 Decode String
 
 ### Week 2：Binary Search / Linked List
 

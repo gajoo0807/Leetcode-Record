@@ -89,9 +89,9 @@ Graph 是 Google 最愛考的一塊，這兩週投入最多時間；bit manipula
 
 ### Week 4：Graph / Union-Find
 
-- [ ] 200 Number of Islands
+- [x] 200 Number of Islands
 - [ ] 133 Clone Graph
-- [ ] 994 Rotting Oranges（multi-source BFS）
+- [x] 994 Rotting Oranges（multi-source BFS）
 - [ ] 417 Pacific Atlantic Water Flow
 - [ ] 207 / 210 Course Schedule I / II（topological sort）
 - [ ] 269 Alien Dictionary

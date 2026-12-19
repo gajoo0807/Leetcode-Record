@@ -94,7 +94,7 @@ Graph 是 Google 最愛考的一塊，這兩週投入最多時間；bit manipula
 - [x] 994 Rotting Oranges（multi-source BFS）
 - [x] 417 Pacific Atlantic Water Flow
 - [x] 207 / 210 Course Schedule I / II（topological sort）
-- [ ] 269 Alien Dictionary
+- [x] 269 Alien Dictionary
 - [ ] 127 Word Ladder
 - [ ] 743 Network Delay Time（Dijkstra）
 - [ ] 787 Cheapest Flights Within K Stops

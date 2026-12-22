@@ -98,7 +98,7 @@ Graph 是 Google 最愛考的一塊，這兩週投入最多時間；bit manipula
 - [ ] 127 Word Ladder
 - [x] 743 Network Delay Time（Dijkstra）
 - [x] 787 Cheapest Flights Within K Stops
-- [ ] 1631 Path With Minimum Effort
+- [x] 1631 Path With Minimum Effort
 - [ ] 684 Redundant Connection（Union-Find）
 - [ ] 721 Accounts Merge
 - [ ] 323 Number of Connected Components

@@ -99,9 +99,9 @@ Graph 是 Google 最愛考的一塊，這兩週投入最多時間；bit manipula
 - [x] 743 Network Delay Time（Dijkstra）
 - [x] 787 Cheapest Flights Within K Stops
 - [x] 1631 Path With Minimum Effort
-- [ ] 684 Redundant Connection（Union-Find）
+- [x] 684 Redundant Connection（Union-Find）
 - [ ] 721 Accounts Merge
-- [ ] 323 Number of Connected Components
+- [x] 323 Number of Connected Components
 - [ ] 399 Evaluate Division
 - [ ] 329 Longest Increasing Path in a Matrix（DFS + memo）
 

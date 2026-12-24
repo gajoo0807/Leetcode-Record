@@ -102,7 +102,7 @@ Graph 是 Google 最愛考的一塊，這兩週投入最多時間；bit manipula
 - [x] 684 Redundant Connection（Union-Find）
 - [ ] 721 Accounts Merge
 - [x] 323 Number of Connected Components
-- [ ] 399 Evaluate Division
+- [x] 399 Evaluate Division
 - [ ] 329 Longest Increasing Path in a Matrix（DFS + memo）
 
 ### Bit 實戰（週末，純 C）

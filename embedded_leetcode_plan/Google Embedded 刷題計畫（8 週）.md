@@ -118,7 +118,7 @@ DP 只練到 Google 常見的 1D/2D 程度，你已經會的 Digit DP、sparse t
 
 - [x] 322 Coin Change
 - [x] 300 Longest Increasing Subsequence（含 O(n log n)）
-- [ ] 139 Word Break
+- [x] 139 Word Break
 - [ ] 1143 Longest Common Subsequence
 - [ ] 72 Edit Distance
 - [ ] 416 Partition Equal Subset Sum
